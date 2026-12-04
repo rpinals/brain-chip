@@ -20,7 +20,7 @@ This protocol describes the segmentation and quantitative analysis of vessels in
    - Select **Image > Crop**.
 7. Install the BoneJ plugin if it is not already installed.
 
-## 2. Data Preprocessing
+## 2. Data Pre-processing
 
 1. Assemble the cropped image files for a batch in one folder named `batchYYMMDD`, where `YYMMDD` denotes the batch date.
 2. Create a folder named `vesselImages`.
@@ -51,7 +51,7 @@ Train a classifier on representative images from your dataset, accounting for im
    - To remove an incorrectly annotated region, double-click its trace in the corresponding class list.
 3. Select **Save data** to export the training data as an `.arff` file.
    - These files contain the extracted pixel-feature vectors, not the annotated ROIs.
-4. Repeat the annotation process for several representative images from the dataset, using identical class definitions, feature settings, and preprocessing.
+4. Repeat the annotation process for several representative images from the dataset, using identical class definitions, feature settings, and pre-processing.
 5. Combine the `.arff` training datasets into a single compatible `.arff` file, preserving the feature definitions, attribute order, and class labels. Load the combined file using **Load data**.
 6. Select **Train classifier** and then **Save classifier**. Use a versioned file name for the saved classifier (`.model`).
    - Note: training may require substantial memory.
